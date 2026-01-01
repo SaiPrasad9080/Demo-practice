@@ -1,2 +1,2 @@
 # Demo-practice
-for practice
+This is my first github repository.
